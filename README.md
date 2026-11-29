@@ -102,6 +102,6 @@ Data Integration → Data Transformation → Data Modeling → KPI Development �
 
 ## Let's connect
 
-I'm open to opportunities in **Data Science, Machine Learning, AI Engineering, Data Analytics, and Business Intelligence**.
+I'm open to opportunities in **Data Science, Data Analytics, Machine Learning, AI Engineering, Business Intelligence, and Automation**.
 
 [LinkedIn](https://www.linkedin.com/in/bandar-farhan) · [GitHub](https://github.com/bandar-farhan)
