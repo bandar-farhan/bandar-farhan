@@ -19,7 +19,7 @@ I build data-driven solutions and intelligent systems, combining machine learnin
 - 🔧 Interested in building end-to-end solutions, from data processing and backend integration to user-facing applications.
 - 🌱 Continuously exploring AI engineering, intelligent automation, and scalable data solutions.
 - 📍 Based in Jeddah, Saudi Arabia.
-- 🇸🇦 Son of a Saudi Mother.
+- 🪪 Son of a Saudi Mother — Eligible for Saudization (Nitaqat).
 - 💼 Open to opportunities in Data Science, AI Engineering, Machine Learning, Business Intelligence, and Automation.
 
 ## Technical toolkit
