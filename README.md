@@ -1,6 +1,7 @@
 # Hi, I'm Bandar Farhan 👋
 
-### Data Scientist | AI Engineer | Machine Learning Engineer | Business Intelligence Analyst
+### Data Scientist · AI Engineer · Machine Learning Engineer · Business Intelligence Analyst
+
 
 I build data-driven solutions and intelligent systems, combining machine learning, business intelligence, AI agents, and workflow automation to solve practical problems.
 
@@ -17,6 +18,9 @@ I build data-driven solutions and intelligent systems, combining machine learnin
 - 🧠 Worked on predictive modeling, deep learning, model evaluation, and classification tasks.
 - 🔧 Interested in building end-to-end solutions, from data processing and backend integration to user-facing applications.
 - 🌱 Continuously exploring AI engineering, intelligent automation, and scalable data solutions.
+- 📍 Based in Jeddah, Saudi Arabia.
+- 🇸🇦 Son of a Saudi Mother.
+- 💼 Open to opportunities in Data Science, AI Engineering, Machine Learning, Business Intelligence, and Automation.
 
 ## Technical toolkit
 
